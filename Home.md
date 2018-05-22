@@ -1,7 +1,7 @@
-#OreSat Reaction Wheel and Magnetorquer Driver Board
+# OreSat Reaction Wheel and Magnetorquer Driver Board
 
-##Requierments
+## Requierments
 
-##Results
+## Results
 
 
