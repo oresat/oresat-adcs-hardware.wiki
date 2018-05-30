@@ -1,3 +1,3 @@
-[**Home**](https://github.com/oresat/oresat-acs-board/wiki/OreSat-Reaction-Wheel-and-Magnetorquer-Driver-Board)
+[**Home**](https://github.com/oresat/oresat-acs-board/wiki)
 
 + [Project Requirements and Information]
