@@ -1,6 +1,6 @@
 [**Home**](https://github.com/oresat/oresat-acs-board/wiki)
 
-[**ACS Firmware**](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware)<br/>
+<details><summary>[**ACS Firmware**](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware)</summary><p>
 > [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview)<br/>
 
 > [State Machine](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#state-machine)
@@ -12,6 +12,7 @@
 > [Subsystems](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#subsystems)<br/>
 > > [ADC](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#adc)<br/>
 > > > [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview-1)<br/>
+</p></details>
 +++
 
 
