@@ -11,6 +11,21 @@
 * [Subsystems](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#subsystems)
    * [ADC](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#adc)
       * [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview-1)
+      * [Operation and Configuration](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#operation-and-configuration)
+   * [SPI](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#spi)
+      * [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview-2)
+      * [Operation and Configuration](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#operation-and-configuration-1)
+   * [PWM](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#pwm)
+      * [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview-3)
+      * [Operation and Configureation](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#operation-and-configuration-2)
+   * [CAN](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#can)
+      * [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview-4)
+      * [Operation and Configuration](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#operation-and-configuration-3)
+* [Board Operation Procedure](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#board-operating-procedure)
+   * [Build Environment](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#build-environment)
+   * [Programming a Board](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#programming-a-board)
+   * [Operation Through CAN](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#operating-through-can)
+* [Current Motor Control](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#current-motor-control).
 
 
 </p></details>
