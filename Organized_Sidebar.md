@@ -1,6 +1,6 @@
 [**Home**](https://github.com/oresat/oresat-acs-board/wiki)
 
-<details><summary>[**ACS Firmware**](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware)</summary><p>
+<details>[**ACS Firmware**](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware)<p>
 > [Overview](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#overview)<br/>
 
 > [State Machine](https://github.com/oresat/oresat-acs-board/wiki/ACS-Firmware#state-machine)
